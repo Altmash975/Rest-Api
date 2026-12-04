@@ -1,0 +1,35 @@
+.mainpost{
+    height: 300px;
+    width: 300px;
+    background-color:antiquewhite;
+    border: 2px solid black;
+    text-align: center;
+    color:brown;
+    margin: 20px;
+
+}
+.parent{
+    display: flex;
+    flexbox-direction: row-reverse;
+}
+
+#black{
+    color: black;
+}
+
+#postpara{
+    font-size: 20px;
+    line-height: 1.5;
+}
+form button{
+    background-color:brown;
+    color: white;
+    margin-left: 20px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+a{
+    color: black;
+}

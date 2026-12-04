@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Main page</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <h1>Welcome to the Main Page</h1>
+    <% for(post of data) { %>
+        <div class="mainpost">
+            <h2 id="black"> <%= post.name %></h2>
+            <p><%= post.content %></p>
+        </div>
+        <div class="parent">
+            <div class="child">
+                <form action="/posts/<%= post.id %>" method="get">
+            <button>View Post</button>
+        </form>
+        </div>
+        <div>
+        <form action="/posts/<%= post.id%>/edits" method="get">
+            <button>Edit Post</button>
+        </form>
+        </div>
+        <div>
+        <form action="/posts/<%= post.id%>/delete?_method=DELETE" method="post">
+            <button>Delete Post</button>
+        </form>
+        </div>
+        </div>
+    <% } %>
+    <br> <br> <br>
+    <a href="/posts/new">Create New Post</a>
+</body>
+</html>
+
+    
